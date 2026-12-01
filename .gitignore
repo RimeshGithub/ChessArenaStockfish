@@ -96,8 +96,6 @@ Thumbs.db
 installer_output/
 *.aab
 *.msi
-*.apk
-*.exe
 
 # =============================================================================
 # Logs and temporary files
